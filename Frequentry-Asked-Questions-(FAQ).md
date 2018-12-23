@@ -1,6 +1,9 @@
 # Symphytum FAQ
 This article covers the most common and frequently asked questions about Symphytum.
 
+* [General](#general)
+    * [Where does Symphytum save my files and databases?](#where-does-symphytum-save-my-files-and-databases?)
+
 ## General
 ### Where does Symphytum save my files and databases?
 Symphytum stores database entries into a file called `data.db` while binary files like images and documents are stored inside a `files`directory outside the database file.  
