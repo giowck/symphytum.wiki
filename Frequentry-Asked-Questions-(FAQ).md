@@ -2,7 +2,7 @@
 This article covers the most common and frequently asked questions about Symphytum.
 
 * [General](#general)
-    * [Where does Symphytum save my files and databases?](#where-does-symphytum-save-my-files-and-databases?)
+    * [Where does Symphytum save my files and databases?](#where-does-symphytum-save-my-files-and-databases)
 
 ## General
 ### Where does Symphytum save my files and databases?
