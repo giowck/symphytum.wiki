@@ -20,4 +20,4 @@ You can access this directory by entering
 
 ## SQLite Database
 ### Can I access the SQLite database file directly through another database viewer?
-It is possible to open the SQLite file called `data.db` directly through third party apps like [sqlitebrowser](https://sqlitebrowser.org/). It is discouraged to edit data and metadata directly though. Symphytum takes care of the metadata and character escaping (`;` escaped as `\colon`, for example) when editing records and field metadata, instead editing manually the raw database it is possible that [errors in the metadata are introduced](https://github.com/giowck/symphytum/issues/85).
+It is possible to open the SQLite file called `data.db` directly through third party apps like [sqlitebrowser](https://sqlitebrowser.org/). It is discouraged to edit data and metadata directly though. Symphytum takes care of the metadata and character escaping (`;` escaped as `\colon`, for example) when editing records and field metadata. Editing manually the raw database can potentially introduce [errors in the metadata](https://github.com/giowck/symphytum/issues/85).
