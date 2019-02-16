@@ -3,6 +3,8 @@ This article covers the most common and frequently asked questions about Symphyt
 
 * [General](#general)
     * [Where does Symphytum save my files and databases?](#where-does-symphytum-save-my-files-and-databases)
+* [SQLite Database](#sqlite-database)
+    * [Can I access the SQLite database file directly through another database viewer?](#can-i-access-the-sqlite-database-file-directly-through-another-database-viewer)
 
 ## General
 ### Where does Symphytum save my files and databases?
@@ -15,3 +17,7 @@ You can access this directory by entering
 * **macOS**: `~/Library/Application Support/giowisys/Symphytum/`, please see [this article from Macworld](https://www.macworld.com/article/2057221/how-to-view-the-library-folder-in-mavericks.html) about instructions to access the library folder under macOS.
 * **Linux**: `~/.local/share/giowisys/Symphytum`
 * **Linux Snap**: `~/snap/symphytum/current/.local/share/giowisys/Symphytum`
+
+## SQLite Database
+### Can I access the SQLite database file directly through another database viewer?
+It is possible to open the SQLite file called `data.db` directly through third party apps like [sqlitebrowser](https://sqlitebrowser.org/). It is discouraged to edit data and metadata directly though. Symphytum takes care of the metadata and character escaping (`;` escaped as `\colon`, for example) when editing records and field metadata, instead editing manually the raw database it is possible that [errors in the metadata are introduced](https://github.com/giowck/symphytum/issues/85).
