@@ -2,9 +2,11 @@
 This article covers the most common and frequently asked questions about Symphytum.
 
 * [General](#general)
-    * [Where does Symphytum save my files and databases?](#where-does-symphytum-save-my-files-and-databases)
+    * [Where does Symphytum save my files and databases?](#where-does-symphytum-save-my-files-and-databases?)
+* [Printing](#printing)
+    * [Can I configure the order of the fields in the printed document or PDF?](#can-i-configure-the-order-of-the-fields-in-the-printed-document-or-pdf?)
 * [SQLite Database](#sqlite-database)
-    * [Can I access the SQLite database file directly through another database viewer?](#can-i-access-the-sqlite-database-file-directly-through-another-database-viewer)
+    * [Can I access the SQLite database file directly through another database viewer?](#can-i-access-the-sqlite-database-file-directly-through-another-database-viewer?)
 
 ## General
 ### Where does Symphytum save my files and databases?
@@ -17,6 +19,10 @@ You can access this directory by entering
 * **macOS**: `~/Library/Application Support/giowisys/Symphytum/`, please see [this article from Macworld](https://www.macworld.com/article/2057221/how-to-view-the-library-folder-in-mavericks.html) about instructions to access the library folder under macOS.
 * **Linux**: `~/.local/share/giowisys/Symphytum`
 * **Linux Snap**: `~/snap/symphytum/current/.local/share/giowisys/Symphytum`
+
+## Printing
+### Can I configure the order of the fields in the printed document or PDF?
+At this time the printing functionality is very basic, see issue [72](https://github.com/giowck/symphytum/issues/72) and [106](https://github.com/giowck/symphytum/issues/106) for more info.
 
 ## SQLite Database
 ### Can I access the SQLite database file directly through another database viewer?
