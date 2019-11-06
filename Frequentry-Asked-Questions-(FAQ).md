@@ -6,7 +6,7 @@ This article covers the most common and frequently asked questions about Symphyt
 * [Printing](#printing)
     * [Can I configure the order of the fields in the printed document or PDF?](#can-i-configure-the-order-of-the-fields-in-the-printed-document-or-pdf?)
 * [SQLite Database](#sqlite-database)
-    * [Can I access the SQLite database file directly through another database viewer?](#can-i-access-the-sqlite-database-file-directly-through-another-database-viewer?)
+    * [Can I access the SQLite database file directly through another database viewer?](#can-i-access-the-sqlite-database-file-directly-through-another-database-viewer)
 
 ## General
 ### Where does Symphytum save my files and databases?
